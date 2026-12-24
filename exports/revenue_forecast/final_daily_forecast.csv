@@ -1,0 +1,44 @@
+date,h,weekday,point,regime,band,lower,upper,interval_source,festive,festive_peak,immature_actual,model
+2026-12-20,1,Sun,7248.030515065477,working day,h 1-7,6170.657305463413,8537.120270456868,empirical,False,False,6775.31999874115,sarimax_airline_x
+2026-12-21,2,Mon,5518.7438137316385,working day,h 1-7,4698.4179716683375,6500.273361396188,empirical,False,False,,sarimax_airline_x
+2026-12-22,3,Tue,2747.348096293068,working day,h 1-7,2138.3694825704088,3571.463520603947,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-23,4,Wed,707.47869704256,Wednesday (rest day),h 1-7,315.24570684109926,1817.623802846728,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-24,5,Thu,3484.4078049295813,working day,h 1-7,2724.551565030029,4482.00955622295,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-25,6,Fri,1979.4665918340181,working day,h 1-7,865.0698177706741,4235.240936101688,empirical + calendar weights,True,True,,sarimax_airline_x
+2026-12-26,7,Sat,4605.604363294107,working day,h 1-7,3596.7419527589855,5969.325160008876,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-27,8,Sun,4364.236175250264,working day,h 8-14,3406.2251994217413,5614.05102680149,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-28,9,Mon,3322.9856502071643,working day,h 8-14,2555.781886002451,4304.736057641944,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-29,10,Tue,2776.126817126943,working day,h 8-14,2175.736660998909,3610.431131459092,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-30,11,Wed,714.8896006501419,Wednesday (rest day),h 8-14,302.3179361141841,1864.828006211489,empirical + calendar weights,True,False,,sarimax_airline_x
+2026-12-31,12,Thu,3520.907293154151,working day,h 8-14,2727.0758055097504,4538.292369666161,empirical + calendar weights,True,False,,sarimax_airline_x
+2027-01-01,13,Fri,2000.2016841665975,working day,h 8-14,880.350935755602,4256.820563388548,empirical + calendar weights,True,True,,sarimax_airline_x
+2027-01-02,14,Sat,4653.848487299127,working day,h 8-14,3601.736517222172,5996.985871147679,empirical + calendar weights,True,False,,sarimax_airline_x
+2027-01-03,15,Sun,4409.9519455634945,working day,h 15-28,3350.3798023493096,5698.461963656395,empirical + calendar weights,True,False,,sarimax_airline_x
+2027-01-04,16,Mon,3357.7942267000076,working day,h 15-28,2568.1426160108977,4339.269824337633,empirical + calendar weights,True,False,,sarimax_airline_x
+2027-01-05,17,Tue,4707.629699306299,working day,h 15-28,3849.7883384313645,5498.278942216265,empirical,False,False,,sarimax_airline_x
+2027-01-06,18,Wed,211.0381116556895,Wednesday (rest day),h 15-28,65.56432946697909,310.3829906004292,empirical,False,False,,sarimax_airline_x
+2027-01-07,19,Thu,5970.594585052309,working day,h 15-28,4882.611181253892,6973.359541074566,empirical,False,False,,sarimax_airline_x
+2027-01-08,20,Fri,6448.143851820958,working day,h 15-28,5273.139688307729,7531.113494774831,empirical,False,False,,sarimax_airline_x
+2027-01-09,21,Sat,7891.784777164699,working day,h 15-28,6453.7151273847585,9217.214782883526,empirical,False,False,,sarimax_airline_x
+2027-01-10,22,Sun,7478.196105224623,working day,h 15-28,6115.492083550864,8734.163644430047,empirical,False,False,,sarimax_airline_x
+2027-01-11,23,Mon,5693.99485940321,working day,h 15-28,4656.414460986338,6650.304724935705,empirical,False,False,,sarimax_airline_x
+2027-01-12,24,Tue,4756.942547972406,working day,h 15-28,3890.115220929702,5555.873913511799,empirical,False,False,,sarimax_airline_x
+2027-01-13,25,Wed,213.24875504261342,Wednesday (rest day),h 15-28,66.25112177296194,313.63428061720094,empirical,False,False,,sarimax_airline_x
+2027-01-14,26,Thu,6033.13710560416,working day,h 15-28,4933.756976835923,7046.406115615899,empirical,False,False,,sarimax_airline_x
+2027-01-15,27,Fri,6515.688744315155,working day,h 15-28,5328.376305470519,7610.0025926386315,empirical,False,False,,sarimax_airline_x
+2027-01-16,28,Sat,7974.4519394691515,working day,h 15-28,6521.318379496493,9313.765944878769,empirical,False,False,,sarimax_airline_x
+2027-01-17,29,Sun,7556.530888626715,working day,h 29-43,5935.650833493946,8938.948944383572,empirical,False,False,,sarimax_airline_x
+2027-01-18,30,Mon,5753.639972706986,working day,h 29-43,4519.4810162191825,6806.230890659289,empirical,False,False,,sarimax_airline_x
+2027-01-19,31,Tue,4806.771953207081,working day,h 29-43,3775.716710615349,5686.139540788894,empirical,False,False,,sarimax_airline_x
+2027-01-20,32,Wed,215.48255511979488,Wednesday (rest day),h 29-43,71.9304901787806,310.75982716373574,empirical,False,False,,sarimax_airline_x
+2027-01-21,33,Thu,6096.334764739154,working day,h 29-43,4788.66758581573,7211.619460444968,empirical,False,False,,sarimax_airline_x
+2027-01-22,34,Fri,6583.9411756929285,working day,h 29-43,5171.682151924484,7788.4302849769165,empirical,False,False,,sarimax_airline_x
+2027-01-23,35,Sat,8057.985047806906,working day,h 29-43,6329.542798175352,9532.140872389458,empirical,False,False,,sarimax_airline_x
+2027-01-24,36,Sun,7635.686235999624,working day,h 29-43,5997.827315074491,9032.585246447305,empirical,False,False,,sarimax_airline_x
+2027-01-25,37,Mon,5813.909873989827,working day,h 29-43,4566.822990341531,6877.526777408224,empirical,False,False,,sarimax_airline_x
+2027-01-26,38,Tue,4857.123325987298,working day,h 29-43,3815.2676860848305,5745.702368916733,empirical,False,False,,sarimax_airline_x
+2027-01-27,39,Wed,217.7397544556675,Wednesday (rest day),h 29-43,72.6839685964199,314.0150645777339,empirical,False,False,,sarimax_airline_x
+2027-01-28,40,Thu,6160.194425093452,working day,h 29-43,4838.82931370321,7287.161829281429,empirical,False,False,,sarimax_airline_x
+2027-01-29,41,Fri,6652.908557488345,working day,h 29-43,5225.855992178878,7870.01479958863,empirical,False,False,,sarimax_airline_x
+2027-01-30,42,Sat,8142.393173041312,working day,h 29-43,6395.845333860788,9631.990913775131,empirical,False,False,,sarimax_airline_x
+2027-01-31,43,Sun,7715.670742825471,working day,h 29-43,6060.655100946708,9127.202397279581,empirical,False,False,,sarimax_airline_x

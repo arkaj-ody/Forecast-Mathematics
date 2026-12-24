@@ -1,0 +1,35 @@
+# Whitelist. Only the revenue-forecasting project is versioned. Deliberately excluded: secrets (.env), IDE and
+# agent configuration, driver-level data, the daily dashboard (its page and JSON contain driver names), and
+# exploratory scratch output. To version something new, add a "!" rule below rather than loosening "/*".
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/revenue_forecast.ipynb
+!/revenue_forecast.before-engine.ipynb
+!/revenue_forecast_README.md
+!/forecast_engine/
+!/research_notes/
+/research_notes/*
+!/research_notes/Forecasting engine/
+!/exports/
+/exports/*
+!/exports/revenue_forecast/
+
+# Driver-level outputs (anonymised codes, still kept internal), large self-contained HTML charts (regenerable),
+# and exploratory scratch work.
+/exports/revenue_forecast/snapshot_driver_day.csv
+/exports/revenue_forecast/driver_*.csv
+/exports/revenue_forecast/rph_driver_*.csv
+/exports/revenue_forecast/*.html
+/exports/revenue_forecast/engine/scratch/
+
+# Always
+.env
+*.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+._*
+/exports/revenue_forecast/17_driver_shrinkage.png
